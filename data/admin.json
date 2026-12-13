@@ -1,0 +1,5 @@
+{
+    "aciklama": "Şifre password_hash() ile şifrelenmiş halde saklanıyor, gerçek şifre dosyada yazmıyor. Girişte password_verify() ile kontrol ediliyor.",
+    "kullanici": "admin",
+    "sifre": "$2y$10$4d1D4gAq2RZHa7UAuRAxWubMn355l9nxkMxGoKq2Dm7PQgVXa8Due"
+}
